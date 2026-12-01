@@ -1,0 +1,13 @@
+{
+  "name": "movekit",
+  "description": "Search 3D exercise animations, view interactive looping workout cards, and integrate MoveKit clips into fitness apps.",
+  "version": "2.1.0",
+  "author": {
+    "name": "MoveKit",
+    "url": "https://movekit.com"
+  },
+  "homepage": "https://movekit.com/docs/agents",
+  "repository": "https://github.com/movekit-dev/agent-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}

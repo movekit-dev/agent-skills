@@ -1,0 +1,27 @@
+{
+  "repository": "movekit-dev/agent-skills",
+  "description": "Agent skills for the MoveKit exercise animation API. Import 3D exercise videos, posters and metadata (muscles, equipment, instructions) into your fitness app, add looping players for React, React Native, SwiftUI, Jetpack Compose and Flutter, and build workouts by muscle. Claude Code, Cursor, Codex, Copilot, Gemini CLI.",
+  "homepage": "https://movekit.com/docs/agents",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "exercise-database",
+    "exercise-api",
+    "fitness-api",
+    "fitness",
+    "exercises",
+    "workout",
+    "fitness-app",
+    "exercise-animations",
+    "react-native",
+    "expo",
+    "swiftui",
+    "jetpack-compose",
+    "flutter",
+    "cursor",
+    "codex",
+    "gemini-cli",
+    "openapi"
+  ]
+}

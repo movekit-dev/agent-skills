@@ -1,0 +1,19 @@
+{
+  "name": "movekit",
+  "owner": {
+    "name": "MoveKit",
+    "url": "https://movekit.com"
+  },
+  "metadata": {
+    "description": "Plugin bundle and agent skills for the MoveKit 3D exercise animation library and API.",
+    "version": "2.1.0",
+    "repository": "https://github.com/movekit-dev/agent-skills"
+  },
+  "plugins": [
+    {
+      "name": "movekit",
+      "description": "Search 3D exercise animations, view interactive looping workout cards, and integrate MoveKit clips into fitness apps.",
+      "source": "./"
+    }
+  ]
+}
