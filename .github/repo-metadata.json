@@ -1,6 +1,6 @@
 {
   "repository": "movekit-dev/agent-skills",
-  "description": "Official MoveKit agent plugin, skills, and remote MCP server for 588 looping 3D exercise animations. Import MP4 videos, posters, muscles, equipment, and form cues into React, React Native/Expo, Flutter, SwiftUI, and Jetpack Compose apps. Claude Code, Cursor, Codex, Copilot, Gemini CLI.",
+  "description": "MoveKit agent plugin, skills, and MCP server for 588 3D exercise animations. Works with Claude Code, Cursor, Codex, and Copilot.",
   "homepage": "https://movekit.com/docs/agents",
   "topics": [
     "agent-skills",

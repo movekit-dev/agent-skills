@@ -1,62 +1,77 @@
-![MoveKit agent plugin, skills, and MCP server](assets/banner.webp)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner.webp" />
+    <img src="assets/banner.webp" alt="MoveKit agent plugin, skills, and MCP server" width="820" />
+  </picture>
+</p>
 
-# MoveKit agent plugin, skill, and MCP server
+# MoveKit for Coding Agents & MCP
 
-Connect [MoveKit](https://movekit.com) to **Claude Code, Claude Desktop, ChatGPT, Codex, Cursor, Copilot, VS Code, and Gemini CLI**. Search **588 looping 3D exercise animations** (across 16 primary muscles and 29 equipment types), inspect audited form cues, render interactive looping workout cards, check catalogue coverage, and integrate licensed H.264 MP4 clips and first-frame posters into web or mobile fitness apps.
+Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access to [MoveKit](https://movekit.com)'s <!-- movekit:count -->588<!-- /movekit:count --> looping 3D exercise animations (<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types). Works with no API key to start.
 
-Works **with no API key to start**: the remote MCP server searches the full 588-exercise public catalogue, and the importer downloads the 12 sample exercises (MP4 videos, posters, and JSON metadata) into your project. Add `MOVEKIT_API_KEY` from any MoveKit purchase to import everything you own or connect MoveKit Hosted URLs.
+<p align="center">
+  <img src="assets/workout-player.png" alt="Interactive MoveKit 3D workout player card in chat" width="760" />
+</p>
 
-## Install as a plugin (Claude and Codex)
+<p align="center">
+  <em>Interactive 3D workout card and visual picker via MoveKit MCP Apps, plus looping MP4 clips for web and mobile apps.</em>
+</p>
 
-Claude Code and Claude marketplaces:
+<p align="center">
+  <a href="https://movekit.com/library">
+    <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif" alt="MoveKit 3D exercise animation loops" width="760" />
+  </a>
+</p>
 
-```bash
-claude plugin marketplace add movekit-dev/agent-skills
-claude plugin install movekit@movekit
-```
+[Docs](https://movekit.com/docs/agents) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Static JSON/CSV DB](https://github.com/movekit-dev/exercise-database) | [OpenAPI spec](https://api.movekit.com/v1/openapi.json)
 
-Codex CLI and ChatGPT Desktop marketplaces:
+---
 
-```bash
-codex plugin marketplace add movekit-dev/agent-skills
-```
+## Install in one command
 
-## Install as a standalone agent skill
-
-Works with Claude Code, Cursor, Codex, GitHub Copilot, and Gemini CLI:
+**Standalone agent skill** (Claude Code, Cursor, Codex, Copilot, Gemini CLI):
 
 ```bash
 npx skills add https://movekit.com
 ```
 
-Or directly from this repository:
+Or install directly from GitHub: `npx skills add movekit-dev/agent-skills`.
+
+**All-in-one plugin** (skill + remote MCP server):
 
 ```bash
-npx skills add movekit-dev/agent-skills
+# Claude Code
+claude plugin marketplace add movekit-dev/agent-skills
+claude plugin install movekit@movekit
+
+# Codex CLI / ChatGPT Desktop
+codex plugin marketplace add movekit-dev/agent-skills
 ```
 
-Then ask your coding agent:
+Then ask your agent:
 
 > Add MoveKit exercise animations to this app.
 
+Without an API key, the importer pulls the 12 sample exercises (MP4 videos, first-frame posters, and `movekit/catalog.json`) into your project and wires up a 16:9 looping player for your stack.
+
 ## Connect the remote MCP server (keyless)
 
-MoveKit hosts two Streamable HTTP MCP endpoints that require no local install and no API key:
+Two hosted Streamable HTTP MCP endpoints work out of the box with no local install:
 
-- **Full MoveKit MCP (`https://movekit.com/mcp`):** works keyless as the 12-exercise sample account, or send `Authorization: Bearer $MOVEKIT_API_KEY` to check which exercises you own.
-- **Catalogue-only MCP (`https://movekit.com/mcp/catalog`):** read-only public catalogue search, coverage checking, form cues, and interactive workout cards with no key or account.
-
-Claude Code:
+- `https://movekit.com/mcp` searches all <!-- movekit:count -->588<!-- /movekit:count --> exercises and checks ownership when you pass a Bearer key.
+- `https://movekit.com/mcp/catalog` is read-only public catalogue search, audited form cues, and interactive workout cards with no account.
 
 ```bash
+# Claude Code
 claude mcp add --transport http movekit https://movekit.com/mcp
-```
 
-Codex CLI:
-
-```bash
+# Codex CLI
 codex mcp add movekit --url https://movekit.com/mcp
 ```
+
+<details>
+<summary>Cursor and VS Code MCP config</summary>
 
 Cursor (`.cursor/mcp.json`):
 
@@ -83,45 +98,50 @@ VS Code (`.vscode/mcp.json`):
 }
 ```
 
-### MCP tools
+</details>
 
-| Tool | What it does |
-| --- | --- |
-| `search_exercises` | Find exercises across all 588 animations by query, muscle, or equipment |
-| `get_exercise` | Read public metadata (muscles, equipment, aliases, difficulty, duration) for one exercise |
-| `get_exercise_cues` | Read audited step-by-step coaching instructions and common mistakes |
-| `render_workout_plan` | Display a compact 3D looping workout card with form cues and exercise swapping in MCP Apps hosts |
-| `show_exercise` | Display a single-exercise 3D looping demo with target muscles, equipment, and cues |
-| `browse_exercises` | Open a visual exercise picker to preview loops and pick movements in chat |
-| `check_coverage` | Compare up to 200 exercise names against MoveKit's 588-exercise catalogue and your ownership |
-| `list_owned` | List exercises licensed on your account (or the 12-exercise sample with no key) |
-| `list_filters` | List all 16 primary muscles and 29 equipment types with exercise counts |
-| `get_buying_facts` | Read current formats, license summary, and list prices |
+<p align="center">
+  <img src="assets/exercise-browser.png" alt="MoveKit visual exercise picker in MCP Apps" width="760" />
+</p>
 
-## Platform player guides included in the skill
+## Platform player guides
 
-The skill bundles reference implementations for every major web and mobile fitness-app stack, including muted inline 16:9 looping playback, first-frame poster loading, and reduced-motion fallbacks:
+The skill ships ready-to-use 16:9 muted looping player patterns (poster-first loading, reduced motion, error fallbacks) for:
 
-- [Web and React / Next.js](skills/movekit/references/web-react.md)
-- [React Native and Expo (`expo-video`)](skills/movekit/references/react-native-expo.md)
+- [Web / React / Next.js](skills/movekit/references/web-react.md)
+- [React Native / Expo (`expo-video`)](skills/movekit/references/react-native-expo.md)
 - [Flutter (`video_player`)](skills/movekit/references/flutter.md)
 - [SwiftUI (`AVKit`)](skills/movekit/references/swiftui.md)
 - [Jetpack Compose (`Media3 ExoPlayer`)](skills/movekit/references/jetpack-compose.md)
 - [MoveKit Hosted streaming URLs](skills/movekit/references/hosted.md)
 
-## Using your API key
+## Bring in everything you own
 
-With no key, the importer brings in the 12 sample exercises and writes verified MP4 videos, posters, and `movekit/catalog.json` into your project. To import every exercise you own or connect MoveKit Hosted URLs, set your key in your environment and run the import again:
+When you own a pack or individual clips, create a key on your [purchases page](https://movekit.com/account/purchases), set it in your environment, and re-run the import:
 
 ```bash
 export MOVEKIT_API_KEY=mk_live_...
 ```
 
-Create a key on your [purchases page](https://movekit.com/account/purchases). Your shipped app never carries the API key: it plays imported local files (self-hosted, offline) or MoveKit Hosted streaming URLs (`media.movekit.com`).
+Your shipped app never carries the API key. It plays imported local files offline or streams from MoveKit Hosted URLs (`media.movekit.com`).
 
-## Sample exercise JSON record
+<details>
+<summary>All 10 MCP tools and sample exercise JSON</summary>
 
-Each imported exercise in `movekit/catalog.json` (and `GET https://api.movekit.com/v1/exercises/{id}`) follows this schema:
+| Tool | What it does |
+| --- | --- |
+| `search_exercises` | Find exercises across all <!-- movekit:count -->588<!-- /movekit:count --> clips by query, muscle, or equipment |
+| `get_exercise` | Read public metadata for one exercise |
+| `get_exercise_cues` | Read audited step-by-step coaching cues and common mistakes |
+| `render_workout_plan` | Show an interactive 3D looping workout card with cues and swaps |
+| `show_exercise` | Show a single-exercise 3D looping demo card |
+| `browse_exercises` | Open a visual exercise picker inside chat |
+| `check_coverage` | Match up to 200 exercise names against MoveKit and your ownership |
+| `list_owned` | List exercises licensed on your account (or the 12-exercise sample) |
+| `list_filters` | List all <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles and <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types with counts |
+| `get_buying_facts` | Read current formats, license terms, and list prices |
+
+Sample exercise record in `movekit/catalog.json`:
 
 ```json
 {
@@ -148,16 +168,17 @@ Each imported exercise in `movekit/catalog.json` (and `GET https://api.movekit.c
 }
 ```
 
-## TypeScript SDK, CLI, and static exercise database
+</details>
 
-- **TypeScript / JavaScript SDK & CLI (`npm install movekit`):** [github.com/movekit-dev/movekit](https://github.com/movekit-dev/movekit) | [npmjs.com/package/movekit](https://www.npmjs.com/package/movekit) (`npx movekit search squat`, `npx movekit check ...`, `npx movekit import`)
-- **Static JSON & CSV Exercise Database (CC BY 4.0 data):** [github.com/movekit-dev/exercise-database](https://github.com/movekit-dev/exercise-database)
-- **Developer Docs:** [movekit.com/docs](https://movekit.com/docs)
-- **AI Workout Chatbot Guide:** [movekit.com/docs/guides/ai-workout-chatbot](https://movekit.com/docs/guides/ai-workout-chatbot)
-- **OpenAPI 3.1 Contract:** [api.movekit.com/v1/openapi.json](https://api.movekit.com/v1/openapi.json)
-- **Public Catalogue JSON (no key needed):** [movekit.com/catalog.json](https://movekit.com/catalog.json)
+## More from MoveKit
+
+- [TypeScript SDK & CLI (`npm install movekit`)](https://github.com/movekit-dev/movekit)
+- [Static JSON & CSV Exercise Database (CC BY 4.0 data)](https://github.com/movekit-dev/exercise-database)
+- [AI workout chatbot guide](https://movekit.com/docs/guides/ai-workout-chatbot)
+- [Public catalogue JSON](https://movekit.com/catalog.json)
 
 ## License
 
-- **Plugin manifests, skills, guides, and importer scripts in this repository:** [MIT License](LICENSE).
-- **MoveKit 3D exercise videos, posters, and licensed exercise copy:** Covered separately by the [MoveKit License Agreement](https://movekit.com/license), NOT MIT.
+- **Plugin manifests, skills, guides, and importer scripts:** [MIT License](LICENSE).
+- **Promotional preview screenshots (`assets/`):** Copyright MoveKit, excluded from MIT.
+- **MoveKit 3D exercise videos, posters, and licensed copy:** Covered by the [MoveKit License Agreement](https://movekit.com/license), not MIT.
