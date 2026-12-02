@@ -111,7 +111,7 @@ The skill bundles reference implementations for every major web and mobile fitne
 
 ## Using your API key
 
-With no key, the importer brings in the 12 sample exercises and writes verified MP4 videos, posters, and `movekit/catalog.json` into your project. To import every exercise you own or connect MoveKit Hosted URLs, set your key in `.env.local` or your environment and run the import again:
+With no key, the importer brings in the 12 sample exercises and writes verified MP4 videos, posters, and `movekit/catalog.json` into your project. To import every exercise you own or connect MoveKit Hosted URLs, set your key in your environment and run the import again:
 
 ```bash
 export MOVEKIT_API_KEY=mk_live_...
