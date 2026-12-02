@@ -1,5 +1,6 @@
 {
   "name": "movekit",
+  "displayName": "MoveKit",
   "description": "Search 3D exercise animations, render interactive looping workout cards with form cues, check catalogue coverage, and integrate MoveKit clips into fitness apps.",
   "version": "2.1.0",
   "author": {
@@ -9,6 +10,8 @@
   "homepage": "https://movekit.com/docs/agents",
   "repository": "https://github.com/movekit-dev/agent-skills",
   "privacyPolicyUrl": "https://movekit.com/privacy",
+  "supportUrl": "https://movekit.com/contact",
+  "keywords": ["fitness", "workout", "exercise", "gym", "3d-animations", "coaching", "mcp"],
   "icon": ".claude-plugin/icon.png",
   "license": "MIT",
   "skills": "./skills"
