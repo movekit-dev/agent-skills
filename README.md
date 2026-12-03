@@ -8,7 +8,7 @@
 
 # MoveKit for Coding Agents & MCP
 
-Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access to [MoveKit](https://movekit.com)'s <!-- movekit:count -->588<!-- /movekit:count --> looping 3D exercise animations (<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types). Works with no API key to start.
+Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access to [MoveKit](https://movekit.com)'s <!-- movekit:count -->678<!-- /movekit:count --> looping 3D exercise animations (<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types). Works with no API key to start.
 
 <p align="center">
   <img src="assets/workout-player.png" alt="Interactive MoveKit 3D workout player card in chat" width="760" />
@@ -59,7 +59,7 @@ Without an API key, the importer pulls the 12 sample exercises (MP4 videos, firs
 
 Two hosted Streamable HTTP MCP endpoints work out of the box with no local install:
 
-- `https://movekit.com/mcp` searches all <!-- movekit:count -->588<!-- /movekit:count --> exercises and checks ownership when you pass a Bearer key.
+- `https://movekit.com/mcp` searches all <!-- movekit:count -->678<!-- /movekit:count --> exercises and checks ownership when you pass a Bearer key.
 - `https://movekit.com/mcp/catalog` is read-only public catalogue search, audited form cues, and interactive workout cards with no account.
 
 ```bash
@@ -130,7 +130,7 @@ Your shipped app never carries the API key. It plays imported local files offlin
 
 | Tool | What it does |
 | --- | --- |
-| `search_exercises` | Find exercises across all <!-- movekit:count -->588<!-- /movekit:count --> clips by query, muscle, or equipment |
+| `search_exercises` | Find exercises across all <!-- movekit:count -->678<!-- /movekit:count --> clips by query, muscle, or equipment |
 | `get_exercise` | Read public metadata for one exercise |
 | `get_exercise_cues` | Read audited step-by-step coaching cues and common mistakes |
 | `render_workout_plan` | Show an interactive 3D looping workout card with cues and swaps |

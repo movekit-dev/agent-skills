@@ -1,6 +1,6 @@
 {
   "repository": "movekit-dev/agent-skills",
-  "description": "MoveKit agent plugin, skills, and MCP server for 588 3D exercise animations. Works with Claude Code, Cursor, Codex, and Copilot.",
+  "description": "MoveKit agent plugin, skills, and MCP server for 678 3D exercise animations. Works with Claude Code, Cursor, Codex, and Copilot.",
   "homepage": "https://movekit.com/docs/agents",
   "topics": [
     "agent-skills",
