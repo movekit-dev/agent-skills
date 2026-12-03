@@ -126,20 +126,21 @@ export MOVEKIT_API_KEY=mk_live_...
 Your shipped app never carries the API key. It plays imported local files offline or streams from MoveKit Hosted URLs (`media.movekit.com`).
 
 <details>
-<summary>All 10 MCP tools and sample exercise JSON</summary>
+<summary>All 11 MCP tools and sample exercise JSON</summary>
 
-| Tool | What it does |
-| --- | --- |
-| `search_exercises` | Find exercises across all <!-- movekit:count -->678<!-- /movekit:count --> clips by query, muscle, or equipment |
-| `get_exercise` | Read public metadata for one exercise |
-| `get_exercise_cues` | Read audited step-by-step coaching cues and common mistakes |
-| `render_workout_plan` | Show an interactive 3D looping workout card with cues and swaps |
-| `show_exercise` | Show a single-exercise 3D looping demo card |
-| `browse_exercises` | Open a visual exercise picker inside chat |
-| `check_coverage` | Match up to 200 exercise names against MoveKit and your ownership |
-| `list_owned` | List exercises licensed on your account (or the 12-exercise sample) |
-| `list_filters` | List all <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles and <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types with counts |
-| `get_buying_facts` | Read current formats, license terms, and list prices |
+| Tool | Endpoints | What it does |
+| --- | --- | --- |
+| `search_exercises` | `/mcp`, `/mcp/catalog` | Find exercises across all <!-- movekit:count -->678<!-- /movekit:count --> clips by query, muscle, or equipment |
+| `get_exercise` | `/mcp`, `/mcp/catalog` | Read public metadata for one exercise |
+| `get_exercise_cues` | `/mcp`, `/mcp/catalog` | Read audited step-by-step coaching cues and common mistakes |
+| `find_alternatives` | `/mcp`, `/mcp/catalog` | Find swap alternatives matching the same primary muscles with optional equipment filter |
+| `render_workout_plan` | `/mcp`, `/mcp/catalog` | Show an interactive 3D looping workout card with cues and swaps |
+| `show_exercise` | `/mcp`, `/mcp/catalog` | Show a single-exercise 3D looping demo card |
+| `browse_exercises` | `/mcp`, `/mcp/catalog` | Open a visual exercise picker inside chat |
+| `check_coverage` | `/mcp`, `/mcp/catalog` | Match up to 200 exercise names against MoveKit (plus ownership on `/mcp`) |
+| `list_filters` | `/mcp`, `/mcp/catalog` | List all <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles and <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types with counts |
+| `list_owned` | `/mcp` | List exercises licensed on your account (or the 12-exercise sample) |
+| `get_buying_facts` | `/mcp` | Read current formats, license terms, and list prices |
 
 Sample exercise record in `movekit/catalog.json`:
 
