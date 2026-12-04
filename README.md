@@ -8,7 +8,7 @@
 
 # MoveKit for Coding Agents & MCP
 
-Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access to [MoveKit](https://movekit.com)'s <!-- movekit:count -->697<!-- /movekit:count --> looping 3D exercise animations (<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types). Works with no API key to start.
+Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access to [MoveKit](https://movekit.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-skills)'s <!-- movekit:count -->697<!-- /movekit:count --> looping 3D exercise animations (<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types). Works with no API key to start.
 
 <p align="center">
   <img src="assets/workout-player.png" alt="Interactive MoveKit 3D workout player card in chat" width="760" />
@@ -19,12 +19,12 @@ Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access 
 </p>
 
 <p align="center">
-  <a href="https://movekit.com/library">
+  <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=agent-skills">
     <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif" alt="MoveKit 3D exercise animation loops" width="760" />
   </a>
 </p>
 
-[Docs](https://movekit.com/docs/agents) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Static JSON/CSV DB](https://github.com/movekit-dev/exercise-database) | [OpenAPI spec](https://api.movekit.com/v1/openapi.json)
+[Docs](https://movekit.com/docs/agents?utm_source=github&utm_medium=readme&utm_campaign=agent-skills) | [TypeScript SDK & CLI (`movekit`)](https://github.com/movekit-dev/movekit) | [Static JSON/CSV DB](https://github.com/movekit-dev/exercise-database) | [OpenAPI spec](https://api.movekit.com/v1/openapi.json)
 
 ---
 
@@ -117,7 +117,7 @@ The skill ships ready-to-use 16:9 muted looping player patterns (poster-first lo
 
 ## Bring in everything you own
 
-When you own a pack or individual clips, create a key on your [purchases page](https://movekit.com/account/purchases), set it in your environment, and re-run the import:
+When you own a pack or individual clips, create a key on your [purchases page](https://movekit.com/account/purchases?utm_source=github&utm_medium=readme&utm_campaign=agent-skills), set it in your environment, and re-run the import:
 
 ```bash
 export MOVEKIT_API_KEY=mk_live_...
@@ -175,7 +175,7 @@ Sample exercise record in `movekit/catalog.json`:
 
 - [TypeScript SDK & CLI (`npm install movekit`)](https://github.com/movekit-dev/movekit)
 - [Static JSON & CSV Exercise Database (CC BY 4.0 data)](https://github.com/movekit-dev/exercise-database)
-- [AI workout chatbot guide](https://movekit.com/docs/guides/ai-workout-chatbot)
+- [AI workout chatbot guide](https://movekit.com/docs/guides/ai-workout-chatbot?utm_source=github&utm_medium=readme&utm_campaign=agent-skills)
 - [Public catalogue JSON](https://movekit.com/catalog.json)
 
 ## License
