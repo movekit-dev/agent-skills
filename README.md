@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp" />
     <source media="(prefers-color-scheme: light)" srcset="assets/banner.webp" />
-    <img src="assets/banner.webp" alt="MoveKit agent plugin, skills, and MCP server" width="820" />
+    <img src="assets/banner.webp" alt="MoveKit agent plugin, skills, and MCP server" width="100%" />
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
 Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access to [MoveKit](https://movekit.com/?utm_source=github&utm_medium=readme&utm_campaign=agent-skills)'s <!-- movekit:count -->697<!-- /movekit:count --> looping 3D exercise animations (<!-- movekit:muscles -->16<!-- /movekit:muscles --> primary muscles, <!-- movekit:equipment -->29<!-- /movekit:equipment --> equipment types). Works with no API key to start.
 
 <p align="center">
-  <img src="assets/workout-player.png" alt="Interactive MoveKit 3D workout player card in chat" width="760" />
+  <img src="assets/workout-player.png" alt="Interactive MoveKit 3D workout player card in chat" width="100%" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@ Give Claude Code, Cursor, Codex, Copilot, ChatGPT, and Gemini CLI direct access 
 
 <p align="center">
   <a href="https://movekit.com/library?utm_source=github&utm_medium=readme&utm_campaign=agent-skills">
-    <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif" alt="MoveKit 3D exercise animation loops" width="760" />
+    <img src="https://raw.githubusercontent.com/movekit-dev/movekit/main/assets/movekit-preview.gif?v=2" alt="MoveKit 3D exercise animation loops" width="100%" />
   </a>
 </p>
 
@@ -101,7 +101,7 @@ VS Code (`.vscode/mcp.json`):
 </details>
 
 <p align="center">
-  <img src="assets/exercise-browser.png" alt="MoveKit visual exercise picker in MCP Apps" width="760" />
+  <img src="assets/exercise-browser.png" alt="MoveKit visual exercise picker in MCP Apps" width="100%" />
 </p>
 
 ## Platform player guides
