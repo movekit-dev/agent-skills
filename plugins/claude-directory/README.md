@@ -5,7 +5,7 @@ Search MoveKit's curated 3D exercise animation catalogue, render interactive loo
 ## What is included
 
 - **MoveKit MCP server (`https://movekit.com/mcp/catalog`):** Keyless, read-only public catalogue access with interactive 3D workout player, single-exercise demo card, visual exercise picker, form cues, and coverage checks.
-- **MoveKit integration skill (`skills/movekit`):** Guidance for building workouts in chat and integrating self-hosted or MoveKit Hosted exercise clips across Web React, React Native/Expo, SwiftUI, Jetpack Compose, and Flutter.
+- **MoveKit integration skill (`skills/movekit`):** Guidance for building workouts in chat and integrating self-hosted exercise clips across Web React, React Native/Expo, SwiftUI, Jetpack Compose, and Flutter.
 
 ## Documentation & Support
 
