@@ -2,7 +2,7 @@
   "name": "movekit",
   "displayName": "MoveKit",
   "description": "Search 3D exercise animations, render interactive looping workout cards with form cues, check catalogue coverage, and integrate MoveKit clips into fitness apps.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "author": {
     "name": "MoveKit",
     "url": "https://movekit.com"
