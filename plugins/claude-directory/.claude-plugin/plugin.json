@@ -1,15 +1,17 @@
 {
   "name": "movekit",
   "displayName": "MoveKit",
-  "description": "Search 3D exercise animations, render interactive looping workout cards with form cues, check catalogue coverage, and integrate MoveKit clips into fitness apps.",
-  "version": "2.2.0",
+  "description": "Search 3D exercise animations, render interactive looping workout cards with form cues, check catalogue coverage, and display MoveKit clips in fitness apps.",
+  "version": "2.3.0",
   "author": {
     "name": "MoveKit",
     "url": "https://movekit.com"
   },
-  "homepage": "https://movekit.com/docs/agents",
+  "homepage": "https://movekit.com/mcp-server",
   "repository": "https://github.com/movekit-dev/agent-skills",
   "privacyPolicyUrl": "https://movekit.com/privacy",
+  "termsOfServiceUrl": "https://movekit.com/terms",
+  "documentationUrl": "https://movekit.com/mcp-server",
   "supportUrl": "https://movekit.com/contact",
   "keywords": ["fitness", "workout", "exercise", "gym", "3d-animations", "coaching", "mcp"],
   "icon": ".claude-plugin/icon.png",
